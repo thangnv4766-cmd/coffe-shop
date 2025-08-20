@@ -1,0 +1,46 @@
+
+:root{
+  --bg:#ffeef2;
+  --coffee:#8b5e3c;
+}
+
+html,body{scroll-behavior:smooth}
+body{
+  background: var(--bg);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+}
+
+.fw-black{font-weight:900}
+
+.hero .hero-img img{display:block; height: 320px; object-fit: cover}
+@media (min-width: 992px){
+  .hero .hero-img img{height: 360px;}
+}
+
+.soft-card{
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+}
+
+.card-title{font-weight:700}
+
+.menu-row{
+  display:flex; align-items:center; justify-content:space-between; gap:.5rem;
+  padding:.5rem 0; border-top:1px dashed #eee;
+}
+.menu-row:first-child{border-top:none}
+.menu-price{font-size:.8rem; color:#888}
+
+.qty{
+  display:flex; align-items:center; gap:.25rem;
+}
+.qty button{
+  width:28px; height:28px; border-radius:50rem; border:1px solid #ddd; background:#fff;
+  line-height:1; display:flex; align-items:center; justify-content:center;
+}
+.qty span{display:inline-block; width:24px; text-align:center}
+
+footer{background:#f8f9fa}
+
+.badge{user-select:none}
